@@ -1,2 +1,9 @@
+# Ignore PCAP captures
 *.pcap
-output*
+
+# Ignore executables (Windows)
+*.exe
+
+# Ignore build artifacts
+dpi_simple
+dpi_engine
